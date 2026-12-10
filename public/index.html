@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PharmaPlus — Главная</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>PharmaPlus — Аптечный каталог и инструкции к препаратам</h1>
+      <p>Реальные фото упаковок, полная аптечная инструкция при открытии карточки товара, корзина с оплатой по карте и отслеживание заказов.</p>
+      <div style="display:flex; gap:12px; flex-wrap:wrap;">
+        <a href="/catalog.html" class="btn btn-primary" style="background:#ffffff; color:#5c941e;">Открыть каталог</a>
+        <a href="/categories.html" class="btn btn-outline" style="background:transparent; color:#ffffff; border-color:rgba(255,255,255,0.5);">Категории</a>
+      </div>
+    </section>
+
+    <div class="section-header">
+      <h2>Популярные товары</h2>
+      <a href="/catalog.html" class="btn btn-outline btn-sm">Весь каталог</a>
+    </div>
+    <div id="popularProductsGrid" class="products-grid"></div>
+  </main>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

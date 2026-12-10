@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Аптека Онлайн — Каталог</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="section-header">
+      <h2>Каталог препаратов</h2>
+    </div>
+
+    <div class="filters-bar">
+      <input type="search" id="searchInput" class="input" placeholder="Поиск по названию препарата..." />
+      <select id="categoryFilter" class="select">
+        <option value="">Все категории</option>
+      </select>
+    </div>
+
+    <div id="catalogGrid" class="products-grid"></div>
+  </main>
+
+  <script type="module" src="/js/catalog.js"></script>
+</body>
+</html>
